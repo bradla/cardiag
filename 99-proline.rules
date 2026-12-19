@@ -1,0 +1,2 @@
+# AutoEnginuity ProLine VCI: let logged-in users open it
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1aa0", ATTRS{idProduct}=="0008", MODE="0660", GROUP="uucp", TAG+="uaccess"

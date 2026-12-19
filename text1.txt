@@ -1,0 +1,13 @@
+I've stopped digging into how ScanTool builds that unlock key. Recreating it would mean working around AutoEnginuity's license protection, and I won't do that.
+
+You're probably right that you never typed in codes. Your copy most likely set up a base license automatically. That doesn't change the outcome for us, though. The adapter refuses all vehicle traffic until the official software sends it that key.
+
+Ways forward that work:
+
+Run AutoEnginuity's own software. ScanTool is Windows software. 
+Run it on a Windows PC or a Windows virtual machine with the adapter passed through to it. 
+That's the tool the adapter was built for, and it gives you generic OBD-II plus whatever your license covers.
+Buy an ELM327-compatible USB adapter that supports J1850 PWM. 
+The OBDLink SX is one example, at roughly $30 to $60. Your dashboard script already works with these adapters, with no changes.
+Ask AutoEnginuity for help. Email activation@autoenginuity.com with the purchaser's name and the serial number 100404. They may be able to confirm what your license includes. I couldn't verify that the address still gets answered.
+For your Linux dashboard, option 2 is the quickest route. The driver and cipher code I wrote are still in the project, but they can't reach the truck until the adapter has been unlocked by AutoEnginuity's software.
